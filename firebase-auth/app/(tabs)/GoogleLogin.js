@@ -7,7 +7,7 @@ import { auth } from "../../firebase";
 export default function GoogleLogin() {
   const [request, response, promptAsync] = Google.useAuthRequest({
     expoClientId: "1063125515779-g89ag8sq0ep0p6ndhjgs7ejq4jtdmtsj.apps.googleusercontent.com",
-    webClientId: "1063125515779-e2buk9ipvhIrotofnchvohl7tsaa4hjf.apps.googleusercontent.com",
+    webClientId: "1063125515779-g89ag8sq0ep0p6ndhjgs7ejq4jtdmtsj.apps.googleusercontent.com",
   });
 
   useEffect(() => {
